@@ -1,0 +1,13 @@
+Test-set performance (accuracy / weighted F1-score)
+
+| Data source                     | Model    | Accuracy | F1-score |
+|---------------------------------|----------|----------|----------|
+| Basler camera (displacement)    | 1D-CNN   | 0.9726   | 0.9726   |
+| Basler camera (displacement)    | CNN-LSTM | 0.9932   | 0.9931   |
+| Basler camera (displacement)    | WaveNet  | 1.0000   | 1.0000   |
+| PASCO PS-3216 (acceleration)    | 1D-CNN   | 1.0000   | 1.0000   |
+| PASCO PS-3216 (acceleration)    | CNN-LSTM | 0.9957   | 0.9957   |
+| PASCO PS-3216 (acceleration)    | WaveNet  | 1.0000   | 1.0000   |
+
+Eight structural states (mass-redistribution scenarios): 0 damage, a, b, c, ab, ac, bc, abc.
+Non-overlapping window length W = 1024; split by record (3/1/1 train/val/test per state).

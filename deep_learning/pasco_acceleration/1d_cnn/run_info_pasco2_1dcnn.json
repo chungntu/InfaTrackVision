@@ -1,0 +1,320 @@
+{
+  "dataset_name": "pasco2",
+  "model_name": "1dcnn",
+  "global_seed": 42,
+  "split_seed": 42,
+  "version": "seed42",
+  "device": "cuda",
+  "classes": [
+    "0 damage",
+    "a",
+    "ab",
+    "abc",
+    "ac",
+    "b",
+    "bc",
+    "c"
+  ],
+  "best_epoch": 2,
+  "best_val_acc": 1.0,
+  "best_val_loss": 0.14660213817342668,
+  "test_loss": 0.14660657603341623,
+  "test_acc": 1.0,
+  "dataset_root": "/kaggle/working/DatasetPDT_Pasco2",
+  "config": {
+    "dataset_name": "pasco2",
+    "model_name": "1dcnn",
+    "global_seed": 42,
+    "data": {
+      "root": "/kaggle/working/DatasetPDT_Pasco2",
+      "subdir": "Processed",
+      "channels": 3,
+      "window": 1024,
+      "seed": 42,
+      "return_ct": true,
+      "eps": 1e-08
+    },
+    "training": {
+      "batch_size": 32,
+      "epochs": 100,
+      "learning_rate": 0.001,
+      "num_workers": 0,
+      "global_seed": 42,
+      "split_seed": 42,
+      "local_centering": true,
+      "local_scaling": true
+    },
+    "model": {
+      "fc_dim": 128,
+      "dropout": 0.0
+    },
+    "use_amp": false
+  },
+  "meta": {
+    "split_files": {
+      "train": [
+        {
+          "file": "/kaggle/working/DatasetPDT_Pasco2/0 damage/Processed/T4.npy",
+          "label": 0,
+          "class": "0 damage"
+        },
+        {
+          "file": "/kaggle/working/DatasetPDT_Pasco2/0 damage/Processed/T2.npy",
+          "label": 0,
+          "class": "0 damage"
+        },
+        {
+          "file": "/kaggle/working/DatasetPDT_Pasco2/0 damage/Processed/T3.npy",
+          "label": 0,
+          "class": "0 damage"
+        },
+        {
+          "file": "/kaggle/working/DatasetPDT_Pasco2/a/Processed/T4.npy",
+          "label": 1,
+          "class": "a"
+        },
+        {
+          "file": "/kaggle/working/DatasetPDT_Pasco2/a/Processed/T3.npy",
+          "label": 1,
+          "class": "a"
+        },
+        {
+          "file": "/kaggle/working/DatasetPDT_Pasco2/a/Processed/T1.npy",
+          "label": 1,
+          "class": "a"
+        },
+        {
+          "file": "/kaggle/working/DatasetPDT_Pasco2/ab/Processed/T4.npy",
+          "label": 2,
+          "class": "ab"
+        },
+        {
+          "file": "/kaggle/working/DatasetPDT_Pasco2/ab/Processed/T2.npy",
+          "label": 2,
+          "class": "ab"
+        },
+        {
+          "file": "/kaggle/working/DatasetPDT_Pasco2/ab/Processed/T3.npy",
+          "label": 2,
+          "class": "ab"
+        },
+        {
+          "file": "/kaggle/working/DatasetPDT_Pasco2/abc/Processed/T2.npy",
+          "label": 3,
+          "class": "abc"
+        },
+        {
+          "file": "/kaggle/working/DatasetPDT_Pasco2/abc/Processed/T3.npy",
+          "label": 3,
+          "class": "abc"
+        },
+        {
+          "file": "/kaggle/working/DatasetPDT_Pasco2/abc/Processed/T4.npy",
+          "label": 3,
+          "class": "abc"
+        },
+        {
+          "file": "/kaggle/working/DatasetPDT_Pasco2/ac/Processed/T5.npy",
+          "label": 4,
+          "class": "ac"
+        },
+        {
+          "file": "/kaggle/working/DatasetPDT_Pasco2/ac/Processed/T4.npy",
+          "label": 4,
+          "class": "ac"
+        },
+        {
+          "file": "/kaggle/working/DatasetPDT_Pasco2/ac/Processed/T3.npy",
+          "label": 4,
+          "class": "ac"
+        },
+        {
+          "file": "/kaggle/working/DatasetPDT_Pasco2/b/Processed/T3.npy",
+          "label": 5,
+          "class": "b"
+        },
+        {
+          "file": "/kaggle/working/DatasetPDT_Pasco2/b/Processed/T2.npy",
+          "label": 5,
+          "class": "b"
+        },
+        {
+          "file": "/kaggle/working/DatasetPDT_Pasco2/b/Processed/T1.npy",
+          "label": 5,
+          "class": "b"
+        },
+        {
+          "file": "/kaggle/working/DatasetPDT_Pasco2/bc/Processed/T2.npy",
+          "label": 6,
+          "class": "bc"
+        },
+        {
+          "file": "/kaggle/working/DatasetPDT_Pasco2/bc/Processed/T4.npy",
+          "label": 6,
+          "class": "bc"
+        },
+        {
+          "file": "/kaggle/working/DatasetPDT_Pasco2/bc/Processed/T1.npy",
+          "label": 6,
+          "class": "bc"
+        },
+        {
+          "file": "/kaggle/working/DatasetPDT_Pasco2/c/Processed/T5.npy",
+          "label": 7,
+          "class": "c"
+        },
+        {
+          "file": "/kaggle/working/DatasetPDT_Pasco2/c/Processed/T1.npy",
+          "label": 7,
+          "class": "c"
+        },
+        {
+          "file": "/kaggle/working/DatasetPDT_Pasco2/c/Processed/T2.npy",
+          "label": 7,
+          "class": "c"
+        }
+      ],
+      "val": [
+        {
+          "file": "/kaggle/working/DatasetPDT_Pasco2/0 damage/Processed/T5.npy",
+          "label": 0,
+          "class": "0 damage"
+        },
+        {
+          "file": "/kaggle/working/DatasetPDT_Pasco2/a/Processed/T5.npy",
+          "label": 1,
+          "class": "a"
+        },
+        {
+          "file": "/kaggle/working/DatasetPDT_Pasco2/ab/Processed/T1.npy",
+          "label": 2,
+          "class": "ab"
+        },
+        {
+          "file": "/kaggle/working/DatasetPDT_Pasco2/abc/Processed/T5.npy",
+          "label": 3,
+          "class": "abc"
+        },
+        {
+          "file": "/kaggle/working/DatasetPDT_Pasco2/ac/Processed/T1.npy",
+          "label": 4,
+          "class": "ac"
+        },
+        {
+          "file": "/kaggle/working/DatasetPDT_Pasco2/b/Processed/T4.npy",
+          "label": 5,
+          "class": "b"
+        },
+        {
+          "file": "/kaggle/working/DatasetPDT_Pasco2/bc/Processed/T3.npy",
+          "label": 6,
+          "class": "bc"
+        },
+        {
+          "file": "/kaggle/working/DatasetPDT_Pasco2/c/Processed/T3.npy",
+          "label": 7,
+          "class": "c"
+        }
+      ],
+      "test": [
+        {
+          "file": "/kaggle/working/DatasetPDT_Pasco2/0 damage/Processed/T1.npy",
+          "label": 0,
+          "class": "0 damage"
+        },
+        {
+          "file": "/kaggle/working/DatasetPDT_Pasco2/a/Processed/T2.npy",
+          "label": 1,
+          "class": "a"
+        },
+        {
+          "file": "/kaggle/working/DatasetPDT_Pasco2/ab/Processed/T5.npy",
+          "label": 2,
+          "class": "ab"
+        },
+        {
+          "file": "/kaggle/working/DatasetPDT_Pasco2/abc/Processed/T1.npy",
+          "label": 3,
+          "class": "abc"
+        },
+        {
+          "file": "/kaggle/working/DatasetPDT_Pasco2/ac/Processed/T2.npy",
+          "label": 4,
+          "class": "ac"
+        },
+        {
+          "file": "/kaggle/working/DatasetPDT_Pasco2/b/Processed/T5.npy",
+          "label": 5,
+          "class": "b"
+        },
+        {
+          "file": "/kaggle/working/DatasetPDT_Pasco2/bc/Processed/T5.npy",
+          "label": 6,
+          "class": "bc"
+        },
+        {
+          "file": "/kaggle/working/DatasetPDT_Pasco2/c/Processed/T4.npy",
+          "label": 7,
+          "class": "c"
+        }
+      ]
+    },
+    "window_stride": 1024,
+    "train_files": 24,
+    "val_files": 8,
+    "test_files": 8,
+    "train_samples": 696,
+    "val_samples": 233,
+    "test_samples": 233,
+    "per_class": {
+      "0 damage": {
+        "files": 5,
+        "train_files": 3,
+        "val_files": 1,
+        "test_files": 1
+      },
+      "a": {
+        "files": 5,
+        "train_files": 3,
+        "val_files": 1,
+        "test_files": 1
+      },
+      "ab": {
+        "files": 5,
+        "train_files": 3,
+        "val_files": 1,
+        "test_files": 1
+      },
+      "abc": {
+        "files": 5,
+        "train_files": 3,
+        "val_files": 1,
+        "test_files": 1
+      },
+      "ac": {
+        "files": 5,
+        "train_files": 3,
+        "val_files": 1,
+        "test_files": 1
+      },
+      "b": {
+        "files": 5,
+        "train_files": 3,
+        "val_files": 1,
+        "test_files": 1
+      },
+      "bc": {
+        "files": 5,
+        "train_files": 3,
+        "val_files": 1,
+        "test_files": 1
+      },
+      "c": {
+        "files": 5,
+        "train_files": 3,
+        "val_files": 1,
+        "test_files": 1
+      }
+    }
+  }
+}
