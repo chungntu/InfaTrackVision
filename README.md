@@ -21,7 +21,7 @@ using these materials.
 
 ```
 .
-├── infartrackvision_app/   # Desktop app: camera capture, ROI tracking, displacement extraction
+├── infatrackvision_app/   # Desktop app: camera capture, ROI tracking, displacement extraction
 ├── deep_learning/          # Training scripts, trained-run artefacts, and result summaries
 └── datasets/               # Synchronized displacement (camera) and acceleration (PASCO) data
 ```
@@ -97,13 +97,13 @@ files to `.npy`, builds the windowed splits, trains, and writes the artefacts
 listed above. The split is per-record (3 train / 1 validation / 1 test per
 state) with a fixed seed, so runs are reproducible.
 
-## `infartrackvision_app/`
+## `infatrackvision_app/`
 
 Desktop application (PyQt) for non-contact displacement measurement from a live
 camera, an RTSP stream, or a video file.
 
 ```bash
-cd infartrackvision_app
+cd infatrackvision_app
 pip install -r requirements.txt
 python main.py
 ```
@@ -119,7 +119,7 @@ pixel→mm from the known marker size → export displacement time histories.
 ## Requirements
 
 Python 3.10+. The app dependencies are pinned in
-`infartrackvision_app/requirements.txt`; the training scripts additionally need
+`infatrackvision_app/requirements.txt`; the training scripts additionally need
 `torch`.
 
 ## License
