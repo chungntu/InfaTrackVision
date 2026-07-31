@@ -184,7 +184,7 @@ class Ui_MainWindow(object):
     # setupUi
 
     def retranslateUi(self, MainWindow):
-        MainWindow.setWindowTitle(QCoreApplication.translate("MainWindow", u"InfarTrackVision", None))
+        MainWindow.setWindowTitle(QCoreApplication.translate("MainWindow", u"InfaTrackVision", None))
         self.actionExport_Data.setText(QCoreApplication.translate("MainWindow", u"Show Data Table", None))
         self.actionAdvanced_Setting.setText(QCoreApplication.translate("MainWindow", u"Advanced Settings", None))
         self.actionSwitch_to_single_camera.setText(QCoreApplication.translate("MainWindow", u"Switch to single camera", None))

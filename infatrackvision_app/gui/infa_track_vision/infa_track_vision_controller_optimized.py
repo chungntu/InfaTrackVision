@@ -13,13 +13,13 @@ from qasync import asyncSlot
 
 from gui.advanced_settings.advanced_settings_controller import AdvancedSettingsController
 from gui.identify_targets.identify_targets_controller import IdentifyTargetsController
-from gui.infar_track_vision.infar_track_vision_view import Ui_MainWindow
+from gui.infa_track_vision.infa_track_vision_view import Ui_MainWindow
 from gui.targets_displacement.targets_displacement_controller import TargetsDisplacementController
-from gui.infar_track_vision.simple_frame_buffer import SimpleFrameBuffer
-from gui.infar_track_vision.frame_signal_optimized import FrameSignalOptimized
-from gui.infar_track_vision.camera_manager_optimized import CameraManagerOptimized
-from gui.infar_track_vision.frame_renderer_optimized import FrameRendererOptimized
-from gui.infar_track_vision.graphics_view_manager import GraphicsViewManager
+from gui.infa_track_vision.simple_frame_buffer import SimpleFrameBuffer
+from gui.infa_track_vision.frame_signal_optimized import FrameSignalOptimized
+from gui.infa_track_vision.camera_manager_optimized import CameraManagerOptimized
+from gui.infa_track_vision.frame_renderer_optimized import FrameRendererOptimized
+from gui.infa_track_vision.graphics_view_manager import GraphicsViewManager
 from roi.roi_manager import Roi
 from sql_lite_handle import SQLiteTrackingLogger
 from sources.source_manager import SourceManager
@@ -58,7 +58,7 @@ def load_rtsp_url():
     return ""
 
 
-class InfarTrackVisionControllerOptimized(QMainWindow):
+class InfaTrackVisionControllerOptimized(QMainWindow):
     """Optimized main controller with modular architecture"""
     
     def __init__(self, parent=None):

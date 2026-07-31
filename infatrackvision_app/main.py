@@ -24,8 +24,8 @@ async def main():
     asyncio.set_event_loop(loop)
 
     # Import and initialize controller while splash is showing
-    from gui.infar_track_vision.infar_track_vision_controller_optimized import InfarTrackVisionControllerOptimized
-    controller = InfarTrackVisionControllerOptimized()
+    from gui.infa_track_vision.infa_track_vision_controller_optimized import InfaTrackVisionControllerOptimized
+    controller = InfaTrackVisionControllerOptimized()
     
     # Close splash screen after controller is ready
     splash.close()
