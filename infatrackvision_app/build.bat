@@ -1,8 +1,8 @@
 @echo off
-REM ---- Build CamVibSub (không console) ----
+REM ---- Build InfaTrackVision (không console) ----
 pyinstaller ^
   main.py ^
-  --name CamVibSub ^
+  --name InfaTrackVision ^
   --noconfirm ^
   --clean ^
   --collect-all pypylon ^
