@@ -9,8 +9,6 @@ from matplotlib.widgets import RectangleSelector
 import numpy as np
 from scipy import signal
 
-from global_data import global_data
-
 class FDDPlotsWindow(QDialog):
     def __init__(self, tracking_data_list, parent=None):
         super().__init__(parent)
@@ -20,8 +18,7 @@ class FDDPlotsWindow(QDialog):
 
         # Các biến cho việc chọn đỉnh
         self.selected_peaks = []
-        roi_data = global_data.get_roi_data_list()
-        self.max_selections = len(roi_data)  # Số lần chọn tối đa
+        self.max_selections = 0  # Số lần chọn tối đa, bằng số kênh đo hợp lệ
         self.current_selections = 0
         self.freqs = None
         self.S_db = None
@@ -52,6 +49,7 @@ class FDDPlotsWindow(QDialog):
 
         input_data = np.column_stack(all_data)
         self.n_channels = input_data.shape[1]
+        self.max_selections = self.n_channels
         n_samples = input_data.shape[0]
 
         # Ước lượng tần số lấy mẫu từ timestamp
