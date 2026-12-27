@@ -14,7 +14,8 @@ accelerometer.
 
 This code and data accompany the research paper *"InfaTrackVision: A non-contact
 vibration measurement system using computer vision combined with deep learning
-for structural health monitoring"* (under review). Please cite the paper when
+for structural health monitoring"* (accepted for publication in the Transport and
+Communications Science Journal). Please cite the paper when
 using these materials.
 
 ## Repository layout
@@ -99,7 +100,7 @@ state) with a fixed seed, so runs are reproducible.
 
 ## `infatrackvision_app/`
 
-Desktop application (PyQt) for non-contact displacement measurement from a live
+Desktop application (PySide6) for non-contact displacement measurement from a live
 camera, an RTSP stream, or a video file.
 
 ```bash

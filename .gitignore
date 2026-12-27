@@ -31,6 +31,5 @@ build/
 dist/
 *.egg-info/
 
-plots/
 realtime_plots/
 
